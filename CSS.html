@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS Selectors Example</title>
+
+        <style>
+            /*Universal Selector*/
+            *{
+                front-family: Arial;
+            }
+
+            /* Element Selector */
+            p {
+                color: blue;
+                font-size: 18px;
+            }
+
+            /* ID Selector */
+            #heading {
+                color: red;
+                text-align: center;
+            }
+
+            /* Group Selector */
+            .demo {
+                background-color: lightyellow;
+                padding: 10px;
+            }
+
+            /* Group Selector */
+            h2,h3 {
+                color: green;
+                text-align: center;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <h1 id="heading"> Welcome to CSS Selectors</h1>
+
+        <h2>Element Selector</h2>
+        <p>This is the first paragraph.</p>
+        <p>This is the second paragraph.</p>
+
+        <h2>ID Selector</h2>
+        <h1 id="heading">My College</h1>
+
+        <h2>Class Selector</h2>
+        <p class="demo">This is the first class example.</p>
+        <p class="demo">This is the second class example.</p>
+
+        <h2>Universal Selector</h2>
+        <p>Arial font is applied to all elements.</p>
+
+        <h2>Group Selector</h2>
+        <h3>HTML</h3>
+        <h3>CSS</h3>
+
+    </body>
+</html>

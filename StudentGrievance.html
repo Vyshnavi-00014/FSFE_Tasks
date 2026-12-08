@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Grievance Redressal Portal</title>
+</head>
+
+<body bgcolor="#F8F5EF"
+      background="kl-logo.png">
+
+<center>
+
+    <h1>
+        <font color="#922213">
+            STUDENT GRIEVANCE REDRESSAL PORTAL
+        </font>
+    </h1>
+
+    <img src="https://dfhe5ze0n4pxu.cloudfront.net/College/Logos/Logo-1717236848521.png"
+         alt="KL University Logo" height="100">
+
+    <h3>
+        <font color="#292929">
+            Your Voice Matters!
+        </font>
+    </h3>
+
+    
+
+    
+</center>
+
+<!-- HOME -->
+
+<h2 id="home">
+    <font color="#922213">Home</font>
+</h2>
+
+    <h2>
+        <font color="#292929">
+            Welcome to the Student Grievance Redressal Portal
+        </font>
+    </h2>
+
+    <p>
+        A platform designed to help students report their
+        academic and non-academic concerns.
+    </p>
+
+
+<hr color="#E8E5DF">
+
+<!-- ABOUT US -->
+
+<h2 id="about">
+    <font color="#922213">About Us</font>
+</h2>
+
+<p>
+    The Student Grievance Redressal Cell provides a platform
+    for students to express their concerns and complaints.
+</p>
+
+<p>
+    Our mission is to ensure transparency, fairness and
+    a positive academic environment.
+</p>
+
+<h3>
+    <font color="#292929">Our Objectives</font>
+</h3>
+
+<ul>
+    <li>Provide a platform for student complaints.</li>
+    <li>Ensure fair treatment of students.</li>
+    <li>Improve communication between students and faculty.</li>
+    <li>Resolve student issues effectively.</li>
+    <li>Maintain transparency in grievance handling.</li>
+</ul>
+
+<hr color="#E8E5DF">
+
+<!-- CATEGORIES -->
+
+<h2 id="categories">
+    <font color="#922213">Grievance Categories</font>
+</h2>
+
+<p>Students can report issues related to:</p>
+
+<ol>
+    <li>Academic Issues</li>
+    <li>Faculty Related Issues</li>
+    <li>Examination Issues</li>
+    <li>Hostel Issues</li>
+    <li>Transportation Issues</li>
+    <li>Infrastructure Issues</li>
+    <li>Library Issues</li>
+    <li>Fee Related Issues</li>
+    <li>Other Issues</li>
+</ol>
+
+<hr color="#E8E5DF">
+
+<!-- REGISTRATION -->
+
+<h2 id="register">
+    <font color="#922213">Student Registration</font>
+</h2>
+
+<form>
+
+    <label>Full Name:</label>
+    <input type="text" name="name"
+           placeholder="Enter your name"
+           required minlength="3" maxlength="50">
+
+    <br><br>
+
+    <label>Student ID:</label>
+    <input type="text" name="studentid"
+           placeholder="Enter Student ID"
+           required>
+
+    <br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email"
+           placeholder="Enter email"
+           required>
+
+    <br><br>
+
+    <label>Password:</label>
+    <input type="password" name="password"
+           minlength="8" maxlength="15"
+           required>
+
+    <br><br>
+
+    <label>Age:</label>
+    <input type="number" name="age"
+           min="16" max="30" required>
+
+    <br><br>
+
+    <label>Gender:</label>
+
+    <input type="radio" name="gender" value="Male"> Male
+
+    <input type="radio" name="gender" value="Female"> Female
+
+    <input type="radio" name="gender" value="Other"> Other
+
+    <br><br>
+
+    <label>Department:</label>
+
+    <select name="department" required>
+
+        <option value="">Select Department</option>
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>EEE</option>
+        <option>IT</option>
+        <option>Mechanical</option>
+        <option>Civil</option>
+
+    </select>
+
+    <br><br>
+
+    <label>Date of Birth:</label>
+    <input type="date" name="dob">
+
+    <br><br>
+
+    <label>Address:</label>
+
+    <textarea name="address" rows="4" cols="30"
+              placeholder="Enter your address"></textarea>
+
+    <br><br>
+
+    <input type="checkbox" name="terms" required>
+
+    I agree to the terms and conditions.
+
+    <br><br>
+
+    <input type="submit" value="Register">
+
+    <input type="reset" value="Clear">
+
+</form>
+
+<hr color="#E8E5DF">
+
+<!-- LOGIN -->
+
+<h2 id="login">
+    <font color="#922213">Student Login</font>
+</h2>
+
+<form>
+
+    <label>Student ID:</label>
+    <input type="text" name="studentid" required>
+
+    <br><br>
+
+    <label>Password:</label>
+    <input type="password" name="password" required>
+
+    <br><br>
+
+    <input type="submit" value="Login">
+
+    <input type="reset" value="Clear">
+
+</form>
+
+<hr color="#E8E5DF">
+
+<!-- GRIEVANCE SUBMISSION -->
+
+<h2 id="submit">
+    <font color="#922213">Submit a Grievance</font>
+</h2>
+
+<form>
+
+    <label>Student Name:</label>
+
+    <input type="text" name="studentname"
+           required minlength="3" maxlength="50">
+
+    <br><br>
+
+    <label>Student ID:</label>
+
+    <input type="text" name="studentid" required>
+
+    <br><br>
+
+    <label>Email:</label>
+
+    <input type="email" name="email" required>
+
+    <br><br>
+
+    <label>Department:</label>
+
+    <select name="department" required>
+
+        <option value="">Select Department</option>
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>EEE</option>
+        <option>IT</option>
+        <option>Mechanical</option>
+
+    </select>
+
+    <br><br>
+
+    <label>Grievance Category:</label>
+
+    <select name="category" required>
+
+        <option value="">Select Category</option>
+        <option>Academic Issues</option>
+        <option>Faculty Related Issues</option>
+        <option>Examination Issues</option>
+        <option>Hostel Issues</option>
+        <option>Transportation Issues</option>
+        <option>Infrastructure Issues</option>
+        <option>Library Issues</option>
+        <option>Fee Related Issues</option>
+        <option>Other</option>
+
+    </select>
+
+    <br><br>
+
+    <label>Priority:</label>
+
+    <input type="radio" name="priority" value="Low"> Low
+
+    <input type="radio" name="priority" value="Medium"> Medium
+
+    <input type="radio" name="priority" value="High"> High
+
+    <br><br>
+
+    <label>Grievance Subject:</label>
+
+    <input type="text" name="subject"
+           required minlength="5" maxlength="100">
+
+    <br><br>
+
+    <label>Description:</label>
+
+    <br>
+
+    <textarea name="description"
+              rows="5" cols="45"
+              minlength="10" maxlength="500"
+              placeholder="Describe your grievance"
+              required></textarea>
+
+    <br><br>
+
+    <label>Submission Date:</label>
+
+    <input type="date" name="date" required>
+
+    <br><br>
+
+    <label>Supporting Document:</label>
+
+    <input type="file" name="document"
+           accept=".pdf,.jpg,.jpeg,.png">
+
+    <br><br>
+
+    <input type="submit" value="Submit Grievance">
+
+    <input type="reset" value="Clear">
+
+</form>
+
+<hr color="#E8E5DF">
+
+<!-- TRACK STATUS -->
+
+<h2 id="track">
+    <font color="#922213">Track Grievance Status</font>
+</h2>
+
+<form>
+
+    <label>Grievance ID:</label>
+
+    <input type="text" name="grievanceid"
+           placeholder="Enter Grievance ID" required>
+
+    <input type="submit" value="Check Status">
+
+</form>
+
+<hr color="#E8E5DF">
+
+<!-- GRIEVANCE RECORDS -->
+
+<h2>
+    <font color="#922213">Sample Grievance Records</font>
+</h2>
+
+<table border="2" cellpadding="10"
+       cellspacing="5" width="100%"
+       bgcolor="#FFFFFF">
+
+    <tr bgcolor="#922213">
+
+        <th colspan="4">
+            <font color="#FFFFFF">
+                Grievance Information
+            </font>
+        </th>
+
+    </tr>
+
+    <tr bgcolor="#E8E5DF">
+
+        <th>Grievance ID</th>
+        <th>Category</th>
+        <th>Submission Date</th>
+        <th>Status</th>
+
+    </tr>
+
+    <tr align="center">
+
+        <td>GRV101</td>
+        <td>Academic Issues</td>
+        <td>10-11-2026</td>
+        <td>Pending</td>
+
+    </tr>
+
+    <tr align="center">
+
+        <td>GRV102</td>
+        <td>Hostel Issues</td>
+        <td>11-11-2026</td>
+        <td>Under Review</td>
+
+    </tr>
+
+    <tr align="center">
+
+        <td>GRV103</td>
+        <td>Transportation Issues</td>
+        <td>12-11-2026</td>
+        <td>Resolved</td>
+
+    </tr>
+
+    <tr align="center">
+
+        <td>GRV104</td>
+        <td>Infrastructure Issues</td>
+        <td>13-11-2026</td>
+        <td>Pending</td>
+
+    </tr>
+
+</table>
+
+<hr color="#E8E5DF">
+
+<!-- STATUS INFORMATION -->
+
+<h2>
+    <font color="#922213">Grievance Status Information</font>
+</h2>
+
+<table border="2" cellpadding="10"
+       width="100%" bgcolor="#FFFFFF">
+
+    <tr bgcolor="#922213">
+
+        <th>
+            <font color="#FFFFFF">Status</font>
+        </th>
+
+        <th>
+            <font color="#FFFFFF">Description</font>
+        </th>
+
+    </tr>
+
+    <tr>
+
+        <td>Pending</td>
+        <td>Grievance has been received.</td>
+
+    </tr>
+
+    <tr>
+
+        <td>Under Review</td>
+        <td>Grievance is being examined.</td>
+
+    </tr>
+
+    <tr>
+
+        <td>Resolved</td>
+        <td>The reported issue has been addressed.</td>
+
+    </tr>
+
+    <tr>
+
+        <td>Rejected</td>
+        <td>The grievance has not been accepted.</td>
+
+    </tr>
+
+</table>
+
+<hr color="#E8E5DF">
+
+<!-- GRIEVANCE PROCESS -->
+
+<h2>
+    <font color="#922213">Grievance Resolution Process</font>
+</h2>
+
+<ol>
+
+    <li>Student registers on the portal.</li>
+
+    <li>Student submits a grievance.</li>
+
+    <li>Grievance is received by the concerned department.</li>
+
+    <li>Administrator reviews the complaint.</li>
+
+    <li>Necessary action is taken.</li>
+
+    <li>Grievance is resolved or rejected.</li>
+
+</ol>
+
+<hr color="#E8E5DF">
+
+<!-- CONTACT -->
+
+<h2 id="contact">
+    <font color="#922213">Contact Us</font>
+</h2>
+
+<p>
+    <b>Department:</b>
+    Student Grievance Redressal Cell
+</p>
+
+<p>
+    <b>Institution:</b> KL University
+</p>
+
+<p>
+    <b>Email:</b> grievance@kluniversity.in
+</p>
+
+<p>
+    <b>Working Hours:</b> Monday to Friday
+</p>
+
+<hr color="#922213">
+
+<center>
+
+    <h3>
+        <font color="#922213">
+            STUDENT GRIEVANCE REDRESSAL PORTAL
+        </font>
+    </h3>
+
+    <p>
+        <font color="#292929">
+            <i>Your Concerns, Our Responsibility.</i>
+        </font>
+    </p>
+
+    <p>
+        <a href="#home">
+            <font color="#922213">Back to Top</font>
+        </a>
+    </p>
+
+    <p>
+        Copyright &copy; 2026 All Rights Reserved.
+    </p>
+
+</center>
+
+</body>
+</html>
