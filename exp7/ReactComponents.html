@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Components</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+    <div id="root"></div>
+ 
+    <script type="text/babel">
+        function StudentInfo(props) {
+            return (
+                <div>
+                    <h2>{props.name}</h2>
+                    <p>Course: {props.course}</p>
+                </div>
+            );
+        }
+ 
+        function AssignmentStatus() {
+            const [status, setStatus] = React.useState("Not Submitted");
+ 
+            function updateStatus() {
+                setStatus("Submitted");
+            }
+ 
+            return (
+                <div>
+                    <h3>Assignment Status</h3>
+                    <p>{status}</p>
+                    <button onClick={updateStatus}>Submit Assignment</button>
+                </div>
+            );
+        }
+ 
+        function App() {
+            return (
+                <div>
+                    <h1>Student Dashboard</h1>
+                    <StudentInfo name="Student Details" course="Computer Science Engineering" />
+                    <AssignmentStatus />
+                </div>
+            );
+        }
+ 
+        const root = ReactDOM.createRoot(document.getElementById("root"));
+        root.render(<App />);
+    </script>
+</body>
+</html>
